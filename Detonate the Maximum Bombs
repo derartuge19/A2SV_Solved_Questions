@@ -11,6 +11,7 @@ class Solution(object):
                 # Distance formula: (x1-x2)^2 + (y1-y2)^2 <= r^2
                 if (xi - xj)**2 + (yi - yj)**2 <= ri**2:
                     adj[i].append(j)
+
         
         def bfs(start_node):
             queue = [start_node]
