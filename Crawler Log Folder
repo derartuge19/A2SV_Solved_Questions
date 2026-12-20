@@ -5,7 +5,7 @@ class Solution(object):
         :rtype: int
         """
   
-        stack = []
+        stk = []
         
         for log in logs:
             if log == "../":
